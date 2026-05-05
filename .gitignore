@@ -1,0 +1,12 @@
+# LaTeX build artifacts — never commit these
+slides/**/build/
+
+# Keep out/ folder but ignore generated PDFs (optional: remove next line to track PDFs)
+# slides/**/out/
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*.swo

@@ -1,0 +1,132 @@
+\documentclass{beamer}
+
+% ── Theme & Color ─────────────────────────────────────────────────────────────
+\usetheme{Madrid}
+\usecolortheme{whale}          % deep-blue base
+
+\definecolor{myblue}{RGB}{10, 70, 150}
+\definecolor{mylightblue}{RGB}{173, 210, 240}
+
+\setbeamercolor{palette primary}   {bg=myblue,       fg=white}
+\setbeamercolor{palette secondary} {bg=myblue!80,    fg=white}
+\setbeamercolor{palette tertiary}  {bg=myblue!60,    fg=white}
+\setbeamercolor{palette quaternary}{bg=myblue!40,    fg=white}
+\setbeamercolor{structure}         {fg=myblue}
+\setbeamercolor{block title}       {bg=myblue,       fg=white}
+\setbeamercolor{block body}        {bg=mylightblue!40}
+\setbeamercolor{block title example}{bg=myblue!70,   fg=white}
+\setbeamercolor{block body example} {bg=mylightblue!30}
+
+% ── Packages ──────────────────────────────────────────────────────────────────
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usepackage{graphicx}
+
+% ── Metadata ──────────────────────────────────────────────────────────────────
+\title[Intro to Derivatives]{Basic Introduction to Derivatives}
+\subtitle{Calculus Fundamentals}
+\author{}
+\institute{}
+\date{\today}
+\titlegraphic{%
+  \vspace{0.4cm}%
+  \includegraphics[height=2.2cm]{logo.png}%
+  \\[0.15cm]%
+  {\small\itshape The language of change — one slope at a time.}%
+}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+% ─── Slide 1 : Title ──────────────────────────────────────────────────────────
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% ─── Slide 2 : Contents ───────────────────────────────────────────────────────
+\begin{frame}{Contents}
+  \tableofcontents
+\end{frame}
+
+% ─── Slide 3 : What Is a Derivative? ──────────────────────────────────────────
+\section{What Is a Derivative?}
+\begin{frame}{What Is a Derivative?}
+
+  \begin{block}{Definition}
+    The \textbf{derivative} $f'(x)$ describes how a function $f$ changes
+    \emph{instantaneously} as its input $x$ changes.
+  \end{block}
+
+  \vspace{0.35cm}
+  \textbf{Limit Definition:}
+  \[
+    f'(x) \;=\; \lim_{h \to 0} \frac{f(x+h) - f(x)}{h}
+  \]
+
+  \vspace{0.2cm}
+  \begin{itemize}
+    \item Geometrically: the \textbf{slope of the tangent line} at a point
+    \item Physically: the \textbf{instantaneous rate of change}
+    \item Common notations: $f'(x)$, \;$\dfrac{dy}{dx}$, \;$\dot{y}$
+  \end{itemize}
+
+\end{frame}
+
+% ─── Slide 4 : Examples ───────────────────────────────────────────────────────
+\section{Examples}
+\begin{frame}{Derivative Rules \& Examples}
+
+  \begin{columns}[T]
+
+    \column{0.48\textwidth}
+    \textbf{Power Rule}
+    \[
+      \frac{d}{dx}\!\left[x^n\right] = nx^{n-1}
+    \]
+    \begin{exampleblock}{Practice}
+      \begin{align*}
+        f(x) = x^3  &\;\Rightarrow\; f'(x) = 3x^2 \\[4pt]
+        f(x) = x^2  &\;\Rightarrow\; f'(x) = 2x   \\[4pt]
+        f(x) = 5x   &\;\Rightarrow\; f'(x) = 5
+      \end{align*}
+    \end{exampleblock}
+
+    \column{0.48\textwidth}
+    \textbf{Standard Rules}
+    \begin{exampleblock}{Trig \& Exponentials}
+      \begin{align*}
+        \frac{d}{dx}[\sin x]  &= \cos x           \\[4pt]
+        \frac{d}{dx}[\cos x]  &= -\sin x          \\[4pt]
+        \frac{d}{dx}[e^x]     &= e^x              \\[4pt]
+        \frac{d}{dx}[\ln x]   &= \dfrac{1}{x}
+      \end{align*}
+    \end{exampleblock}
+
+  \end{columns}
+
+\end{frame}
+
+% ─── Slide 5 : Outro ──────────────────────────────────────────────────────────
+\section{Summary}
+\begin{frame}{Summary \& Key Takeaways}
+
+  \begin{block}{What We Covered}
+    \begin{itemize}
+      \item The derivative measures the \textbf{instantaneous rate of change}
+      \item The \textbf{limit definition} underpins all derivative rules
+      \item The \textbf{Power Rule} handles polynomial functions efficiently
+      \item Trig and exponential functions have elegant, memorable derivatives
+      \item Derivatives appear everywhere: \textbf{physics, engineering, economics}
+    \end{itemize}
+  \end{block}
+
+  \vspace{0.5cm}
+  \begin{center}
+    {\Large \textbf{Thank you!}} \\[0.2cm]
+    {\normalsize Next up: Chain Rule, Product Rule, and Applications}
+  \end{center}
+
+\end{frame}
+
+\end{document}

@@ -1,0 +1,328 @@
+\documentclass{beamer}
+
+% ── Theme & Color ─────────────────────────────────────────────────────────────
+\usetheme{Madrid}
+\usecolortheme{whale}          % deep-blue base
+
+\definecolor{myblue}{RGB}{10, 70, 150}
+\definecolor{mylightblue}{RGB}{173, 210, 240}
+
+\setbeamercolor{palette primary}   {bg=myblue,       fg=white}
+\setbeamercolor{palette secondary} {bg=myblue!80,    fg=white}
+\setbeamercolor{palette tertiary}  {bg=myblue!60,    fg=white}
+\setbeamercolor{palette quaternary}{bg=myblue!40,    fg=white}
+\setbeamercolor{structure}         {fg=myblue}
+\setbeamercolor{block title}       {bg=myblue,       fg=white}
+\setbeamercolor{block body}        {bg=mylightblue!40}
+\setbeamercolor{block title example}{bg=myblue!70,   fg=white}
+\setbeamercolor{block body example} {bg=mylightblue!30}
+\setbeamercolor{block title alerted}{bg=red!70!black, fg=white}
+\setbeamercolor{block body alerted} {bg=red!10}
+
+% ── Packages ──────────────────────────────────────────────────────────────────
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usepackage{graphicx}
+
+% ── Metadata ──────────────────────────────────────────────────────────────────
+\title[Linear Equations]{Linear Equations in One Variable}
+\subtitle{SAT Math Prep}
+\author{}
+\institute{}
+\date{\today}
+\titlegraphic{%
+  \vspace{0.4cm}%
+  \includegraphics[height=2.2cm]{logo.png}%
+  \\[0.15cm]%
+  {\small\itshape Master the equation — own the SAT.}%
+}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\begin{document}
+
+% ─── Slide 1 : Title ──────────────────────────────────────────────────────────
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% ─── Slide 2 : Introduction ───────────────────────────────────────────────────
+\section{Introduction}
+\begin{frame}{What Is a Linear Equation in One Variable?}
+
+  \begin{block}{Definition}
+    A \textbf{linear equation in one variable} is an equation that can be
+    written in the form
+    \[
+      ax + b = c
+    \]
+    where $a$, $b$, and $c$ are constants and $x$ is the unknown variable.
+  \end{block}
+
+  \vspace{0.3cm}
+  \begin{itemize}
+    \item The variable $x$ appears to the \textbf{first power only} — no
+          $x^2$, $x^3$, $\sqrt{x}$, etc.
+    \item The graph of a linear equation is always a \textbf{straight line}.
+    \item Examples: \;$2x + 3 = 7$, \quad $5 - x = 12$, \quad
+          $\dfrac{x}{4} = 9$
+  \end{itemize}
+
+  \vspace{0.2cm}
+  \begin{exampleblock}{Why It Matters on the SAT}
+    Linear equations appear in \textbf{every} SAT Math section.
+    Mastering them is the single highest-leverage skill you can develop.
+  \end{exampleblock}
+
+\end{frame}
+
+% ─── Slide 3 : Golden Rules ───────────────────────────────────────────────────
+\section{The Golden Rules}
+\begin{frame}{The Golden Rules of Solving}
+
+  \begin{block}{Core Principle}
+    Whatever you do to \textbf{one side} of the equation, you must do to
+    the \textbf{other side}.  This keeps the equation balanced.
+  \end{block}
+
+  \vspace{0.3cm}
+  \textbf{Four allowed operations:}
+  \begin{itemize}
+    \item \textbf{Add} the same number to both sides
+    \item \textbf{Subtract} the same number from both sides
+    \item \textbf{Multiply} both sides by the same non-zero number
+    \item \textbf{Divide} both sides by the same non-zero number
+  \end{itemize}
+
+  \vspace{0.3cm}
+  \begin{exampleblock}{Goal}
+    Isolate the variable — get $x$ \textbf{alone} on one side:
+    \[
+      x = \text{(some number)}
+    \]
+  \end{exampleblock}
+
+\end{frame}
+
+% ─── Slide 4 : Solving Multi-Step Equations ───────────────────────────────────
+\section{Solving Multi-Step Equations}
+\begin{frame}{Solving $ax + b = cx + d$}
+
+  \begin{block}{Four-Step Strategy}
+    \begin{enumerate}
+      \item \textbf{Distribute} — clear any parentheses on both sides.
+      \item \textbf{Combine like terms} — simplify each side individually.
+      \item \textbf{Move variables} — collect all $x$-terms on one side
+            using addition or subtraction.
+      \item \textbf{Isolate $x$} — divide (or multiply) to solve for $x$.
+    \end{enumerate}
+  \end{block}
+
+  \vspace{0.3cm}
+  \textbf{Quick template:}
+  \[
+    ax + b = cx + d
+    \;\;\xrightarrow{\text{step 3}}\;\;
+    (a - c)x = d - b
+    \;\;\xrightarrow{\text{step 4}}\;\;
+    x = \frac{d - b}{a - c}
+  \]
+  \textit{(valid only when $a \neq c$)}
+
+\end{frame}
+
+% ─── Slide 5 : Worked Example ─────────────────────────────────────────────────
+\section{Worked Example}
+\begin{frame}{Step-by-Step Example}
+
+  \textbf{Solve:} $\;3(x + 4) = 5x - 2$
+
+  \vspace{0.2cm}
+  \begin{columns}[T]
+
+    \column{0.50\textwidth}
+    \begin{exampleblock}{Working}
+      \begin{align*}
+        3(x + 4)   &= 5x - 2           \\[3pt]
+        3x + 12    &= 5x - 2           \\[3pt]
+        12 + 2     &= 5x - 3x          \\[3pt]
+        14         &= 2x               \\[3pt]
+        x          &= 7
+      \end{align*}
+    \end{exampleblock}
+
+    \column{0.46\textwidth}
+    \begin{block}{Steps Used}
+      \begin{enumerate}
+        \item Distribute $3$
+        \item Sides already simplified
+        \item Move $3x$ right; $-2$ left
+        \item Combine: $14 = 2x$
+        \item Divide both sides by $2$
+      \end{enumerate}
+    \end{block}
+
+  \end{columns}
+
+  \vspace{0.25cm}
+  \textbf{Check:} $3(7+4) = 33$ \quad and \quad $5(7)-2 = 33$ \checkmark
+
+\end{frame}
+
+% ─── Slide 6 : The Three Scenarios ────────────────────────────────────────────
+\section{Types of Solutions}
+\begin{frame}{The Three Scenarios}
+
+  \begin{center}
+    \begin{tikzpicture}
+      \draw[myblue, thick, rounded corners=6pt]
+            (0,0) rectangle (10,2.2);
+      \node[myblue, font=\bfseries] at (5,1.7)
+            {After simplifying, what happens to the variable?};
+      \node at (5,0.85)
+            {Variable \textbf{remains} \quad vs. \quad Variable \textbf{cancels out}};
+    \end{tikzpicture}
+  \end{center}
+
+  \vspace{0.2cm}
+  \begin{columns}[T]
+    \column{0.32\textwidth}
+    \begin{block}{\centering One Solution}
+      $x = k$ \\[4pt]
+      Variable isolates to a single value.
+    \end{block}
+
+    \column{0.32\textwidth}
+    \begin{alertblock}{\centering No Solution}
+      e.g.\ $3 = 5$ \\[4pt]
+      Variables cancel; \textbf{false} statement remains.
+    \end{alertblock}
+
+    \column{0.32\textwidth}
+    \begin{exampleblock}{\centering Infinite Solutions}
+      e.g.\ $4 = 4$ \\[4pt]
+      Variables cancel; \textbf{true} statement remains.
+    \end{exampleblock}
+  \end{columns}
+
+\end{frame}
+
+% ─── Slide 7 : Case 1 — One Solution ─────────────────────────────────────────
+\begin{frame}{Case 1 — One Solution}
+
+  \begin{block}{Definition}
+    The equation has exactly \textbf{one value} of $x$ that makes it true.
+    This is the most common case on the SAT.
+  \end{block}
+
+  \vspace{0.3cm}
+  \textbf{Example:} $\;2x + 3 = 13$
+
+  \vspace{0.15cm}
+  \begin{exampleblock}{Solution}
+    \begin{align*}
+      2x + 3 &= 13 \\
+      2x     &= 10 \\
+      x      &= 5
+    \end{align*}
+  \end{exampleblock}
+
+  \vspace{0.2cm}
+  \begin{itemize}
+    \item The variable \textbf{does not cancel} — it survives to give
+          $x = 5$.
+    \item One unique solution: the lines representing both sides of the
+          equation intersect at \textbf{exactly one point}.
+  \end{itemize}
+
+\end{frame}
+
+% ─── Slide 8 : Case 2 — No Solution ──────────────────────────────────────────
+\begin{frame}{Case 2 — No Solution}
+
+  \begin{alertblock}{Definition}
+    After simplification the variable \textbf{cancels completely}, leaving a
+    \textbf{false numerical statement} (e.g.\ $3 = 5$).
+    No value of $x$ can satisfy the equation.
+  \end{alertblock}
+
+  \vspace{0.3cm}
+  \textbf{Example:} $\;2x + 3 = 2x + 5$
+
+  \vspace{0.15cm}
+  \begin{exampleblock}{Solution Attempt}
+    \begin{align*}
+      2x + 3 &= 2x + 5 \\
+      3      &= 5       \quad \leftarrow \textbf{FALSE!}
+    \end{align*}
+  \end{exampleblock}
+
+  \vspace{0.15cm}
+  \begin{itemize}
+    \item Subtracting $2x$ from both sides makes $x$ disappear.
+    \item The resulting statement $3 = 5$ is \textbf{never true}.
+    \item Geometrically: two \textbf{parallel lines} — they never intersect.
+  \end{itemize}
+
+\end{frame}
+
+% ─── Slide 9 : Case 3 — Infinite Solutions ────────────────────────────────────
+\begin{frame}{Case 3 — Infinite Solutions}
+
+  \begin{block}{Definition}
+    After simplification the variable \textbf{cancels completely}, leaving a
+    \textbf{true numerical statement} (e.g.\ $4 = 4$).
+    Every value of $x$ satisfies the equation.
+  \end{block}
+
+  \vspace{0.3cm}
+  \textbf{Example:} $\;3x + 4 = 3x + 4$
+
+  \vspace{0.15cm}
+  \begin{exampleblock}{Solution Attempt}
+    \begin{align*}
+      3x + 4 &= 3x + 4 \\
+      4      &= 4       \quad \leftarrow \textbf{TRUE (always)!}
+    \end{align*}
+  \end{exampleblock}
+
+  \vspace{0.15cm}
+  \begin{itemize}
+    \item Subtracting $3x$ from both sides makes $x$ disappear.
+    \item The resulting statement $4 = 4$ is \textbf{always true}.
+    \item Geometrically: the two sides describe the \textbf{same line}.
+  \end{itemize}
+
+\end{frame}
+
+% ─── Slide 10 : SAT Strategy & Summary ───────────────────────────────────────
+\section{SAT Strategy \& Summary}
+\begin{frame}{SAT Strategy \& Summary}
+
+  \begin{block}{Quick Decision Framework}
+    \begin{enumerate}
+      \item Simplify both sides (distribute, combine like terms).
+      \item If $x$ \textbf{remains} $\;\Rightarrow\;$ \textbf{One solution}.
+      \item If $x$ \textbf{cancels} and the result is \textbf{false}
+            $\;\Rightarrow\;$ \textbf{No solution}.
+      \item If $x$ \textbf{cancels} and the result is \textbf{true}
+            $\;\Rightarrow\;$ \textbf{Infinite solutions}.
+    \end{enumerate}
+  \end{block}
+
+  \vspace{0.25cm}
+  \begin{exampleblock}{SAT Tip}
+    The SAT often asks \emph{``For what value of $k$ does the equation have
+    no solution / infinite solutions?''} — set the coefficients of $x$ equal
+    and solve for $k$, then check the constants.
+  \end{exampleblock}
+
+  \vspace{0.25cm}
+  \begin{center}
+    {\Large \textbf{You've got this!}} \\[0.2cm]
+    {\normalsize Next up: Linear Inequalities \& Systems of Equations}
+  \end{center}
+
+\end{frame}
+
+\end{document}
